@@ -1,93 +1,411 @@
-<div class="gallery">
 
-    <picture>
-        <source srcset="images/write-3-1.webp" type="image/webp">
-        <source srcset="images/write-3-1.jpg" type="image/jpeg">
-        <source srcset="images/write-3-1.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-1.png" type="image/png">
-        <source srcset="images/write-3-1.jfif" type="image/jpeg">
-        <img src="images/write-3-1.jpg" alt="Writing 03 — Image 1" loading="lazy">
-    </picture>
+<!DOCTYPE html>
+<html lang="en">
 
-    <picture>
-        <source srcset="images/write-3-2.webp" type="image/webp">
-        <source srcset="images/write-3-2.jpg" type="image/jpeg">
-        <source srcset="images/write-3-2.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-2.png" type="image/png">
-        <source srcset="images/write-3-2.jfif" type="image/jpeg">
-        <img src="images/write-3-2.jpg" alt="Writing 03 — Image 2" loading="lazy">
-    </picture>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <picture>
-        <source srcset="images/write-3-3.webp" type="image/webp">
-        <source srcset="images/write-3-3.jpg" type="image/jpeg">
-        <source srcset="images/write-3-3.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-3.png" type="image/png">
-        <source srcset="images/write-3-3.jfif" type="image/jpeg">
-        <img src="images/write-3-3.jpg" alt="Writing 03 — Image 3" loading="lazy">
-    </picture>
+<title>The Self That Remains | Bita Negahdar</title>
 
-    <picture>
-        <source srcset="images/write-3-4.webp" type="image/webp">
-        <source srcset="images/write-3-4.jpg" type="image/jpeg">
-        <source srcset="images/write-3-4.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-4.png" type="image/png">
-        <source srcset="images/write-3-4.jfif" type="image/jpeg">
-        <img src="images/write-3-4.jpg" alt="Writing 03 — Image 4" loading="lazy">
-    </picture>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <picture>
-        <source srcset="images/write-3-5.webp" type="image/webp">
-        <source srcset="images/write-3-5.jpg" type="image/jpeg">
-        <source srcset="images/write-3-5.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-5.png" type="image/png">
-        <source srcset="images/write-3-5.jfif" type="image/jpeg">
-        <img src="images/write-3-5.jpg" alt="Writing 03 — Image 5" loading="lazy">
-    </picture>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <picture>
-        <source srcset="images/write-3-6.webp" type="image/webp">
-        <source srcset="images/write-3-6.jpg" type="image/jpeg">
-        <source srcset="images/write-3-6.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-6.png" type="image/png">
-        <source srcset="images/write-3-6.jfif" type="image/jpeg">
-        <img src="images/write-3-6.jpg" alt="Writing 03 — Image 6" loading="lazy">
-    </picture>
+<link rel="stylesheet" href="style.css">
 
-    <picture>
-        <source srcset="images/write-3-7.webp" type="image/webp">
-        <source srcset="images/write-3-7.jpg" type="image/jpeg">
-        <source srcset="images/write-3-7.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-7.png" type="image/png">
-        <source srcset="images/write-3-7.jfif" type="image/jpeg">
-        <img src="images/write-3-7.jpg" alt="Writing 03 — Image 7" loading="lazy">
-    </picture>
+<style>
 
-    <picture>
-        <source srcset="images/write-3-8.webp" type="image/webp">
-        <source srcset="images/write-3-8.jpg" type="image/jpeg">
-        <source srcset="images/write-3-8.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-8.png" type="image/png">
-        <source srcset="images/write-3-8.jfif" type="image/jpeg">
-        <img src="images/write-3-8.jpg" alt="Writing 03 — Image 8" loading="lazy">
-    </picture>
+/* =========================================
+   ARTICLE PAGE
+========================================= */
 
-    <picture>
-        <source srcset="images/write-3-9.webp" type="image/webp">
-        <source srcset="images/write-3-9.jpg" type="image/jpeg">
-        <source srcset="images/write-3-9.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-9.png" type="image/png">
-        <source srcset="images/write-3-9.jfif" type="image/jpeg">
-        <img src="images/write-3-9.jpg" alt="Writing 03 — Image 9" loading="lazy">
-    </picture>
+.article-page{
+    background:#FFFFFF;
+    color:#252525;
+    min-height:100vh;
+}
 
-    <picture>
-        <source srcset="images/write-3-10.webp" type="image/webp">
-        <source srcset="images/write-3-10.jpg" type="image/jpeg">
-        <source srcset="images/write-3-10.jpeg" type="image/jpeg">
-        <source srcset="images/write-3-10.png" type="image/png">
-        <source srcset="images/write-3-10.jfif" type="image/jpeg">
-        <img src="images/write-3-10.jpg" alt="Writing 03 — Image 10" loading="lazy">
-    </picture>
+.article-header{
+    background:#111111;
+    color:#FFFFFF;
+}
 
-</div>
+.article-container{
+    max-width:900px;
+    margin:0 auto;
+    padding:90px 30px 60px;
+}
+
+.article-meta{
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:#CAA2A2;
+    margin-bottom:22px;
+}
+
+.article-title{
+    font-size:clamp(34px,5vw,54px);
+    line-height:1.15;
+    font-weight:500;
+    color:#171717;
+    margin-bottom:35px;
+}
+
+.article-divider{
+    width:55px;
+    height:2px;
+    background:#CAA2A2;
+    margin-bottom:40px;
+}
+
+.article-body{
+    direction:rtl;
+    text-align:justify;
+    font-family:Tahoma, Arial, sans-serif;
+    font-size:16px;
+    line-height:2.35;
+    color:#444444;
+}
+
+.article-body p{
+    margin-bottom:27px;
+}
+
+.article-body em{
+    font-style:italic;
+    direction:ltr;
+    unicode-bidi:embed;
+}
+
+.article-body .english-term{
+    direction:ltr;
+    unicode-bidi:embed;
+    display:inline-block;
+    font-family:"DM Sans",Arial,sans-serif;
+}
+
+.article-gallery{
+    max-width:1100px;
+    margin:30px auto 80px;
+    padding:0 30px;
+}
+
+.article-gallery .gallery{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:18px;
+}
+
+.article-gallery .gallery picture{
+    display:block;
+    overflow:hidden;
+    background:#F3F0F0;
+}
+
+.article-gallery .gallery img{
+    display:block;
+    width:100%;
+    height:auto;
+    object-fit:cover;
+    transition:transform .5s ease;
+}
+
+.article-gallery .gallery picture:hover img{
+    transform:scale(1.025);
+}
+
+.article-back{
+    max-width:900px;
+    margin:0 auto;
+    padding:0 30px 80px;
+    text-align:center;
+}
+
+.article-back a{
+    display:inline-block;
+    padding:12px 22px;
+    border:1px solid #CAA2A2;
+    color:#9B7777;
+    font-size:11px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    transition:.25s ease;
+}
+
+.article-back a:hover{
+    background:#CAA2A2;
+    color:#FFFFFF;
+}
+
+/* =========================================
+   LANGUAGE LINK
+========================================= */
+
+.language-link{
+    font-size:11px;
+    letter-spacing:1px;
+    color:#CAA2A2;
+    border:1px solid #CAA2A2;
+    padding:8px 12px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:760px){
+
+    .article-container{
+        padding:65px 22px 40px;
+    }
+
+    .article-title{
+        font-size:36px;
+    }
+
+    .article-body{
+        font-size:15px;
+        line-height:2.2;
+    }
+
+    .article-gallery{
+        padding:0 18px;
+        margin-bottom:55px;
+    }
+
+    .article-gallery .gallery{
+        grid-template-columns:1fr;
+        gap:14px;
+    }
+
+    .article-back{
+        padding:0 20px 60px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body class="article-page">
+
+<!-- =========================================
+     HEADER
+========================================= -->
+
+<header class="article-header">
+
+    <div class="logo">
+        BITA NEGAHDAR
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About</a>
+
+        <a href="writing.html">Writing</a>
+
+        <a href="research.html">Research</a>
+
+        <a href="art-psychology.html">Art &amp; Psychology</a>
+
+        <a href="index.html#contact" class="contact-link">
+            Contact
+        </a>
+
+        <a href="fa/writing-3.html" class="language-link">
+            فارسی
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================
+     ARTICLE CONTENT
+========================================= -->
+
+<main>
+
+    <article class="article-container">
+
+        <div class="article-meta">
+            Writing 03
+        </div>
+
+        <h1 class="article-title">
+            The Self That Remains
+        </h1>
+
+        <div class="article-divider"></div>
+
+        <div class="article-body">
+
+            <p>
+                در روان‌شناسی تحولی، هویت مفهومی ثابت و یک‌بار شکل‌گرفته نیست؛ بلکه در طول زندگی و در مواجهه با تغییرات پی‌درپی رشد می‌کند. انسان در مسیر تحول خود با تغییرات جسمانی، روانی، اجتماعی و فرهنگی روبه‌رو می‌شود؛ تغییراتی که می‌توانند برداشت او از خویشتن و جایگاهش در جهان را دگرگون کنند. با این حال، در میان این دگرگونی‌ها، نوعی احساس تداوم نیز وجود دارد؛ احساسی که به فرد اجازه می‌دهد خود را، با وجود تفاوت‌هایش، همان فرد پیشین بداند.
+            </p>
+
+            <p>
+                مفهوم تداوم خود (<span class="english-term">Self-Continuity</span>) به تجربه پیوند میان خودِ گذشته، حال و آینده اشاره دارد. این پیوند لزوماً به معنای ثابت ماندن ویژگی‌ها، باورها یا حتی ظاهر فرد نیست؛ بلکه به توانایی فرد در درک ارتباط میان مراحل مختلف زندگی خود مربوط می‌شود. هویت زمانی می‌تواند در برابر تغییرات انعطاف‌پذیر باقی بماند که فرد بتواند تجربه‌های تازه را در روایت شخصی خود جای دهد و میان آنچه بوده، آنچه هست و آنچه در حال تبدیل شدن به آن است، ارتباط برقرار کند.
+            </p>
+
+            <p>
+                مجموعه عکاسی <em>Almerisa</em> اثر Rineke Dijkstra نمونه‌ای تأمل‌برانگیز برای مشاهده این فرایند است. این مجموعه، زندگی دختری به نام آلمریسا را در طول سال‌های مختلف دنبال می‌کند؛ از نخستین تصاویر او در دوران کودکی تا مراحل بعدی زندگی‌اش. تکرار پرتره‌ها در فاصله‌های زمانی، امکان مشاهده تغییرات تدریجی در چهره، بدن، پوشش و وضعیت اجتماعی او را فراهم می‌کند. در عین حال، مواجهه با این تصاویر پرسشی اساسی را پیش می‌کشد: چه چیزی در میان این همه تغییر، احساس آشنایی و تداوم را حفظ می‌کند؟
+            </p>
+
+            <p>
+                در این تصاویر، بدن به سطحی برای مشاهده زمان تبدیل می‌شود. تغییرات ظاهری تنها نشانه‌های رشد جسمانی نیستند؛ آن‌ها با تجربه‌های زیسته، موقعیت اجتماعی، روابط و تحولات روانی فرد نیز ارتباط دارند. با این حال، نمی‌توان صرفاً از روی ظاهر تصاویر درباره تجربه درونی آلمریسا نتیجه‌گیری کرد. آنچه مجموعه امکان می‌دهد، مشاهده هم‌زمان تفاوت و پیوستگی است؛ دیدن فردی که در هر تصویر تغییر کرده، اما همچنان در امتداد همان مسیر زندگی قرار دارد.
+            </p>
+
+            <p>
+                از منظر روان‌شناختی، مواجهه با تغییر زمانی می‌تواند به گسست در احساس هویت منجر شود که فرد نتواند تجربه‌های تازه را با روایت پیشین خود پیوند دهد. در مقابل، تنظیم و یکپارچه‌سازی تغییرات به فرد کمک می‌کند تا بدون انکار گذشته یا مقاومت در برابر تحول، تصویری منسجم‌تر از خود بسازد. بنابراین تداوم هویت به معنای حفظ یک شکل ثابت از خویشتن نیست؛ بلکه حاصل توانایی معنا دادن به تغییر و پذیرفتن آن به‌عنوان بخشی از زندگی است.
+            </p>
+
+            <p>
+                مجموعه <em>Almerisa</em> ما را به تأمل درباره رابطه زمان، بدن و هویت دعوت می‌کند. تصاویر نشان می‌دهند که خودِ انسان نه در ثبات کامل، بلکه در امتداد تغییرات شکل می‌گیرد. آنچه باقی می‌ماند، الزاماً همان چهره، بدن یا موقعیت گذشته نیست؛ بلکه امکان پیوند دادن تجربه‌های متفاوت و ساختن روایتی پیوسته از زندگی است. تغییرِ بدونِ تنظیم می‌تواند به بی‌ثباتی منجر شود؛ اما تغییرِ تنظیم‌شده می‌تواند به شکل‌گیری هویت تبدیل شود.
+            </p>
+
+        </div>
+
+    </article>
+
+
+    <!-- =====================================
+         IMAGE GALLERY
+    ====================================== -->
+
+    <section class="article-gallery">
+
+        <div class="gallery">
+
+            <picture>
+                <source srcset="images/write-3-1.webp" type="image/webp">
+                <source srcset="images/write-3-1.jpg" type="image/jpeg">
+                <source srcset="images/write-3-1.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-1.png" type="image/png">
+                <source srcset="images/write-3-1.jfif" type="image/jpeg">
+                <img src="images/write-3-1.jpg" alt="Writing 03 — Image 1" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/write-3-2.webp" type="image/webp">
+                <source srcset="images/write-3-2.jpg" type="image/jpeg">
+                <source srcset="images/write-3-2.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-2.png" type="image/png">
+                <source srcset="images/write-3-2.jfif" type="image/jpeg">
+                <img src="images/write-3-2.jpg" alt="Writing 03 — Image 2" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/write-3-3.webp" type="image/webp">
+                <source srcset="images/write-3-3.jpg" type="image/jpeg">
+                <source srcset="images/write-3-3.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-3.png" type="image/png">
+                <source srcset="images/write-3-3.jfif" type="image/jpeg">
+                <img src="images/write-3-3.jpg" alt="Writing 03 — Image 3" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/write-3-4.webp" type="image/webp">
+                <source srcset="images/write-3-4.jpg" type="image/jpeg">
+                <source srcset="images/write-3-4.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-4.png" type="image/png">
+                <source srcset="images/write-3-4.jfif" type="image/jpeg">
+                <img src="images/write-3-4.jpg" alt="Writing 03 — Image 4" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/write-3-5.webp" type="image/webp">
+                <source srcset="images/write-3-5.jpg" type="image/jpeg">
+                <source srcset="images/write-3-5.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-5.png" type="image/png">
+                <source srcset="images/write-3-5.jfif" type="image/jpeg">
+                <img src="images/write-3-5.jpg" alt="Writing 03 — Image 5" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/write-3-6.webp" type="image/webp">
+                <source srcset="images/write-3-6.jpg" type="image/jpeg">
+                <source srcset="images/write-3-6.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-6.png" type="image/png">
+                <source srcset="images/write-3-6.jfif" type="image/jpeg">
+                <img src="images/write-3-6.jpg" alt="Writing 03 — Image 6" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/write-3-7.webp" type="image/webp">
+                <source srcset="images/write-3-7.jpg" type="image/jpeg">
+                <source srcset="images/write-3-7.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-7.png" type="image/png">
+                <source srcset="images/write-3-7.jfif" type="image/jpeg">
+                <img src="images/write-3-7.jpg" alt="Writing 03 — Image 7" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/write-3-8.webp" type="image/webp">
+                <source srcset="images/write-3-8.jpg" type="image/jpeg">
+                <source srcset="images/write-3-8.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-8.png" type="image/png">
+                <source srcset="images/write-3-8.jfif" type="image/jpeg">
+                <img src="images/write-3-8.jpg" alt="Writing 03 — Image 8" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/write-3-9.webp" type="image/webp">
+                <source srcset="images/write-3-9.jpg" type="image/jpeg">
+                <source srcset="images/write-3-9.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-9.png" type="image/png">
+                <source srcset="images/write-3-9.jfif" type="image/jpeg">
+                <img src="images/write-3-9.jpg" alt="Writing 03 — Image 9" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/write-3-10.webp" type="image/webp">
+                <source srcset="images/write-3-10.jpg" type="image/jpeg">
+                <source srcset="images/write-3-10.jpeg" type="image/jpeg">
+                <source srcset="images/write-3-10.png" type="image/png">
+                <source srcset="images/write-3-10.jfif" type="image/jpeg">
+                <img src="images/write-3-10.jpg" alt="Writing 03 — Image 10" loading="lazy">
+            </picture>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         BACK TO WRITING
+    ====================================== -->
+
+    <div class="article-back">
+
+        <a href="writing.html">
+            Back to Writing
+        </a>
+
+    </div>
+
+</main>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <p>
+        © 2026 Bita Negahdar. All rights reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
